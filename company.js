@@ -164,6 +164,6 @@ window.COMPANY_DATA = {
      ※ Googleフォームの「埋め込みURL」を貼り付けてください
         （フォーム編集画面 → 送信 → < > アイコン → URLをコピー）
   ---------------------------------------------------------- */
-  "form_embed_url": "https://docs.google.com/forms/d/e/1FAIpQLSfCRXTbzG6S1dKBRrbE0SKKijdeqsAv_bQCKNCei_kXS0q9PQ/viewform?embedded=true"
+  "form_embed_url": "https://docs.google.com/forms/d/e/1FAIpQLScNi6HbIsQodlx123l70pgs6svc9wWyAHBh1tkwP49KQvoP0Q/viewform?embedded=true"
 
 };
